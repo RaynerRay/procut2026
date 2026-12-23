@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <section className="not-found"><span className="eyebrow"><i/> 404 / PAGE NOT FOUND</span><h1>That page isn't<br/><em>in the drawing.</em></h1><Link className="button button-orange" href="/">Return home</Link></section>}
