@@ -22,9 +22,14 @@ export const SITE_CONFIG = {
   copyrightYear: 2026,
 } as const;
 
-export function whatsappUrl(message: string, number = SITE_CONFIG.whatsapp) {
+export function whatsappUrl(
+  message: string,
+  number: string = SITE_CONFIG.whatsapp
+) {
   const cleanNumber = number.replace(/\D/g, "");
-  return cleanNumber ? `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}` : "";
+  return cleanNumber
+    ? `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`
+    : "";
 }
 export function contactHref() {
   return SITE_CONFIG.email ? `mailto:${SITE_CONFIG.email}` : "/contact";
